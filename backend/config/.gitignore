@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+**/venv/
+**/.venv/
+
+# Database
+*.sqlite3
+*.db
+
+# Environment variables
+.env
+
+# React
+node_modules/
+dist/
